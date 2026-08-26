@@ -1,0 +1,159 @@
+/* Timespace — jaysamolowicz.com
+   Skeleton styles. Clean, editorial, trustworthy. Light + dark aware. */
+
+:root {
+  --bg: #fbfaf7;
+  --bg-alt: #f2efe8;
+  --ink: #1c1b19;
+  --ink-soft: #4a4844;
+  --muted: #7a776f;
+  --rule: #e2ddd2;
+  --accent: #7a4a2b;      /* warm brown — grounded, not techy */
+  --accent-ink: #ffffff;
+  --band: #211f1c;        /* honest-note dark band */
+  --band-ink: #f4f1ea;
+  --maxw: 46rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161513;
+    --bg-alt: #1e1d1a;
+    --ink: #ece9e2;
+    --ink-soft: #c4c0b6;
+    --muted: #8f8b81;
+    --rule: #2e2c28;
+    --accent: #c98a5e;
+    --accent-ink: #14120f;
+    --band: #0e0d0b;
+    --band-ink: #ece9e2;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.06rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 1.4rem;
+}
+
+h1, h2 {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { text-decoration: underline; }
+
+em { font-style: italic; }
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: clamp(3.5rem, 9vw, 6.5rem) 0 clamp(2.5rem, 6vw, 4rem);
+  border-bottom: 1px solid var(--rule);
+}
+.eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 1.4rem;
+}
+.hero h1 {
+  font-size: clamp(1.85rem, 5.2vw, 3rem);
+  margin: 0 0 1.5rem;
+}
+.lede {
+  font-size: 1.12rem;
+  color: var(--ink-soft);
+  margin: 0 0 1.1rem;
+}
+
+/* ---------- buttons ---------- */
+.btn-row { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.btn {
+  display: inline-block;
+  padding: 0.72rem 1.3rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: transform 0.08s ease, background 0.15s ease;
+}
+.btn:hover { text-decoration: none; transform: translateY(-1px); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-ghost { border: 1px solid var(--rule); color: var(--ink); }
+
+/* ---------- doors ---------- */
+.door { padding: clamp(3rem, 7vw, 5rem) 0; border-bottom: 1px solid var(--rule); }
+.door-alt { background: var(--bg-alt); }
+.door h2 { font-size: clamp(1.4rem, 3.6vw, 2rem); margin: 0 0 1.2rem; }
+.door p { color: var(--ink-soft); margin: 0 0 1.1rem; }
+
+.links { list-style: none; padding: 0; margin: 1.8rem 0 0; }
+.links li { padding: 0.7rem 0; border-top: 1px solid var(--rule); }
+.links li:last-child { border-bottom: 1px solid var(--rule); }
+.links a { text-decoration: none; color: var(--ink); display: block; }
+.links a:hover { color: var(--accent); }
+.links strong { font-weight: 600; }
+
+/* ---------- email capture ---------- */
+.capture {
+  margin-top: 2.2rem;
+  padding: 1.3rem;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 0.7rem;
+}
+.door-alt .capture { background: var(--bg); }
+.capture label { display: block; font-weight: 600; margin-bottom: 0.8rem; }
+.capture-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.capture input {
+  flex: 1 1 10rem;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.45rem;
+  background: var(--bg-alt);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.98rem;
+}
+.capture input::placeholder { color: var(--muted); }
+.capture button {
+  flex: 0 0 auto;
+  padding: 0.65rem 1.3rem;
+  border: none;
+  border-radius: 0.45rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* ---------- honest note band ---------- */
+.honest { background: var(--band); color: var(--band-ink); padding: clamp(3rem, 7vw, 4.5rem) 0; }
+.honest h2 { color: var(--band-ink); font-size: clamp(1.3rem, 3.2vw, 1.7rem); margin: 0 0 1rem; }
+.honest p { color: var(--band-ink); opacity: 0.9; margin: 0; }
+
+/* ---------- footer ---------- */
+.site-footer { padding: 2.6rem 0 3.4rem; }
+.site-footer p { margin: 0 0 0.4rem; }
+.muted { color: var(--muted); font-size: 0.95rem; }

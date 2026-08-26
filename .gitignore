@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# editor
+.vscode/
+*.swp
+
+# local notes not meant for the public repo
+/_local/
