@@ -213,3 +213,43 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .nav-links.open a { padding: 0.6rem 0; }
   .nav-toggle { display: inline-block; background: none; border: 1px solid var(--line-2); color: var(--star); border-radius: 0.35rem; padding: 0.4rem 0.7rem; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
 }
+
+/* ---------------- multi-page additions ---------------- */
+.nav-links a[aria-current="page"] { color: var(--star); }
+
+/* home teasers */
+.teasers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+a.card { text-decoration: none; display: block; transition: transform 0.1s ease, border-color 0.15s ease; }
+a.card:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--dim); }
+a.card .tag { margin: 0 0 0.9rem; }
+a.card .go { display: inline-block; margin-top: 0.4rem; color: var(--here); }
+
+/* writing index */
+.post-list { margin-top: 1.8rem; }
+.post-item { display: block; padding: 1.1rem 0; border-top: 1px solid var(--line); }
+.post-item:last-child { border-bottom: 1px solid var(--line); }
+.post-item:hover { text-decoration: none; }
+.post-item .date { display: block; color: var(--dimmer); margin-bottom: 0.3rem; }
+.post-item .post-title { font-family: var(--serif); font-size: 1.4rem; color: var(--star); }
+.post-item:hover .post-title { color: var(--here); }
+.post-item .post-sum { display: block; color: var(--dim); font-size: 0.98rem; margin-top: 0.25rem; }
+
+/* article page */
+.post-h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); color: var(--star); margin: 0 0 0.6rem; }
+.post-meta { margin: 0 0 2rem; color: var(--dimmer); }
+.prose { font-size: 1.08rem; }
+.prose h2 { font-family: var(--serif); font-size: 1.7rem; color: var(--star); margin: 2.2rem 0 0.8rem; line-height: 1.15; }
+.prose h3 { font-family: var(--serif); font-size: 1.35rem; color: var(--star); margin: 1.8rem 0 0.6rem; }
+.prose p { color: var(--dim); margin: 0 0 1.1rem; }
+.prose strong { color: var(--star); font-weight: 500; }
+.prose a { color: var(--here); }
+.prose ul, .prose ol { color: var(--dim); padding-left: 1.2rem; }
+.prose li { margin: 0.35rem 0; }
+.prose blockquote { border-left: 2px solid var(--line-2); margin: 1.4rem 0; padding-left: 1.1rem; color: var(--dim); font-style: italic; }
+.prose code { font-family: var(--mono); font-size: 0.9em; background: var(--void-2); padding: 0.1rem 0.35rem; border-radius: 0.25rem; }
+.post-back { margin-top: 2.6rem; }
+.post-back a { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+
+@media (max-width: 760px) {
+  .teasers { grid-template-columns: 1fr; }
+}
