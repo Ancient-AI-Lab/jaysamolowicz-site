@@ -1,0 +1,102 @@
+---
+permalink: /warm/index.html
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timespace | Jay Samolowicz (warm variant)</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/warm.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="brand" href="/warm/">Jay Samolowicz <span class="pin">&#9673;</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-links" id="menu">
+      <a href="/timespace/">Timespace</a>
+      <a href="/method/">The Method</a>
+      <a href="/writing/">Writing</a>
+      <a href="/about/">About</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">AI and physics</p>
+        <h1>I am Jay Samolowicz, and I used AI to do real physics.</h1>
+        <p class="lede">Over two years, a set of AI tools and one determined person worked through the whole thing: reading the literature, doing the math, and writing the code. <strong>Most of the time the result was finding out an idea did not work, and saying so.</strong></p>
+        <p class="lede">This is where that work lives. The ideas, the results, and the method that kept the AI honest.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/timespace/">Read the reframe</a>
+          <a class="btn btn-ghost" href="/method/">See the method</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <span><b>A photo of Jay</b>Warm, plain, looking straight at the reader. This is the human the whole site is built around.</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <div class="teasers">
+          <a class="card" href="/timespace/">
+            <p class="tag">the idea</p>
+            <h3>Timespace</h3>
+            <p>What if time is not only a flow, but a place you can point to? A plain-language reframe of some of the biggest open questions in physics.</p>
+            <span class="go">Read the reframe &rarr;</span>
+          </a>
+          <a class="card" href="/method/">
+            <p class="tag">the method</p>
+            <h3>Keeping AI honest</h3>
+            <p>Where a frontier model failed over two years of hard research, and the checks that caught it. The paper and the kit are free.</p>
+            <span class="go">See the method &rarr;</span>
+          </a>
+          <a class="card" href="/writing/">
+            <p class="tag">writing</p>
+            <h3>Writing</h3>
+            <p>One idea at a time, explained plainly. New pieces land as the videos and chapters go out.</p>
+            <span class="go">Read &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="honest">
+    <div class="wrap narrow">
+      <h2>What this is, and what it is not</h2>
+      <p>The physics here is offered at hypothesis status. It is a reframe worth examining, with no new measurement claimed. The mechanism search behind it came back negative, and I say so plainly. The method is demonstrated, with its limits named. Nothing here asks you to believe the physics is right. It asks you to check the work, which is what a real claim should invite.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="/warm/">Jay Samolowicz <span class="pin">&#9673;</span></a>
+      <p class="muted">A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+
+</body>
+</html>
