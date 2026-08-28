@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timespace theory | Jay Samolowicz</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Timespace theory, in plain language: what if time is not only a flow, but also a location, and space does the same two jobs the other way round? A reframe of physics by Jay Samolowicz, offered to be checked.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Timespace theory | Jay Samolowicz">
+  <meta property="og:description" content="Timespace theory, in plain language: what if time is not only a flow, but also a location, and space does the same two jobs the other way round? A reframe of physics by Jay Samolowicz, offered to be checked.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/jaysamolowicz-site/assets/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="brand" href="/jaysamolowicz-site/">
+      <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <line x1="1" y1="12" x2="17" y2="12"></line>
+        <line x1="6" y1="1" x2="6" y2="17"></line>
+        <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+      </svg>
+      Jay Samolowicz
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-links" id="menu">
+      <a href="/jaysamolowicz-site/timespace/" aria-current="page">Timespace</a>
+      <a href="/jaysamolowicz-site/method/">AI Methodology</a>
+      <a href="/jaysamolowicz-site/writing/">Writing</a>
+      <a href="/jaysamolowicz-site/about/">About</a>
+    </div>
+  </nav>
+
+  <section class="section">
+  <div class="col read">
+    <div class="section-head">
+      <p class="mono">the idea</p>
+    </div>
+    <h2>A different way to look at physics</h2>
+    <span class="grade note grade-lead" data-grade="hypothesis">
+      <input class="note-toggle" type="checkbox" id="g-ts-page">
+      <label class="grade-tag" for="g-ts-page">hypothesis</label>
+      <small class="note-body">Offered as a way of seeing worth examining, not a proven theory. No new measurement is claimed.</small>
+    </span>
+    <p>What if time is not only something that carries you forward? What if it is also a place? What if there is a second side to reality that ordinary physics has been leaving out, not because it is hidden, but because no one thought to look for it?</p>
+    <p>This is a plain-language reframe of some of the biggest open questions in physics, told without equations and without jargon. It is offered as a way of seeing worth examining, not as a proven theory. I will tell you exactly where it is solid and exactly where it is still an open question.</p>
+    <ul class="links">
+      <li><a href="#"><span class="k">read</span> The chapters, free, as they are written</a></li>
+      <li><a href="#"><span class="k">paper</span> The formal version, free and public</a></li>
+      <li><a href="#"><span class="k">book</span> <em>If the Far Side Is Real</em>, the whole picture in one place</a></li>
+    </ul>
+    <form class="capture" action="https://buttondown.com/api/emails/embed-subscribe/REPLACE_WITH_USERNAME" method="post" data-list="reader">
+      <label for="reader-email">Get new chapters as they land.</label>
+      <div class="capture-row">
+        <input type="text" name="metadata__first_name" placeholder="First name" autocomplete="given-name">
+        <input id="reader-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required="">
+        <button type="submit">Subscribe</button>
+      </div>
+      <input type="hidden" name="tag" value="reader">
+    </form>
+  </div>
+</section>
+
+
+  <footer class="site-footer">
+    <div class="col">
+      <a class="brand" href="/jaysamolowicz-site/">
+        <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <line x1="1" y1="12" x2="17" y2="12"></line>
+          <line x1="6" y1="1" x2="6" y2="17"></line>
+          <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+        </svg>
+        Jay Samolowicz
+      </a>
+      <p>A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
+      <p class="egg"><a href="/jaysamolowicz-site/1996/" rel="nofollow">est. 1996</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+    })();
+  </script>
+
+</body>
+</html>

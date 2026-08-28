@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing | Jay Samolowicz</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Essays and video companions from Jay Samolowicz. One idea at a time, explained plainly, the way you would explain it to a friend who knows no physics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Writing | Jay Samolowicz">
+  <meta property="og:description" content="Essays and video companions from Jay Samolowicz. One idea at a time, explained plainly, the way you would explain it to a friend who knows no physics.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/jaysamolowicz-site/assets/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="brand" href="/jaysamolowicz-site/">
+      <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <line x1="1" y1="12" x2="17" y2="12"></line>
+        <line x1="6" y1="1" x2="6" y2="17"></line>
+        <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+      </svg>
+      Jay Samolowicz
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-links" id="menu">
+      <a href="/jaysamolowicz-site/timespace/">Timespace</a>
+      <a href="/jaysamolowicz-site/method/">AI Methodology</a>
+      <a href="/jaysamolowicz-site/writing/" aria-current="page">Writing</a>
+      <a href="/jaysamolowicz-site/about/">About</a>
+    </div>
+  </nav>
+
+  <section class="section">
+  <div class="col read">
+    <div class="section-head">
+      <p class="mono">writing</p>
+    </div>
+    <h2>Writing</h2>
+    <p>New pieces land here as the videos and chapters go out. Each one takes a single idea and explains it plainly, the way you would explain it to a friend who knows no physics.</p>
+
+    
+    <div class="post-list">
+      
+      <a class="post-item" href="/jaysamolowicz-site/writing/what-timespace-means/">
+        <span class="date mono">2026-08-27</span>
+        <span class="post-title">Time does two jobs</span>
+        <span class="post-sum">The one idea the whole thing is built on, in plain words.</span>
+      </a>
+      
+    </div>
+    
+  </div>
+</section>
+
+
+  <footer class="site-footer">
+    <div class="col">
+      <a class="brand" href="/jaysamolowicz-site/">
+        <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <line x1="1" y1="12" x2="17" y2="12"></line>
+          <line x1="6" y1="1" x2="6" y2="17"></line>
+          <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+        </svg>
+        Jay Samolowicz
+      </a>
+      <p>A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
+      <p class="egg"><a href="/jaysamolowicz-site/1996/" rel="nofollow">est. 1996</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+    })();
+  </script>
+
+</body>
+</html>

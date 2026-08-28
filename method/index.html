@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Methodology | Jay Samolowicz</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A discipline for trustworthy AI-assisted research: the record of where a frontier model failed over two years of hard research, and the checks that caught it. Free paper and reproducibility kit.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Methodology | Jay Samolowicz">
+  <meta property="og:description" content="A discipline for trustworthy AI-assisted research: the record of where a frontier model failed over two years of hard research, and the checks that caught it. Free paper and reproducibility kit.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/jaysamolowicz-site/assets/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="brand" href="/jaysamolowicz-site/">
+      <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <line x1="1" y1="12" x2="17" y2="12"></line>
+        <line x1="6" y1="1" x2="6" y2="17"></line>
+        <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+      </svg>
+      Jay Samolowicz
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="nav-links" id="menu">
+      <a href="/jaysamolowicz-site/timespace/">Timespace</a>
+      <a href="/jaysamolowicz-site/method/" aria-current="page">AI Methodology</a>
+      <a href="/jaysamolowicz-site/writing/">Writing</a>
+      <a href="/jaysamolowicz-site/about/">About</a>
+    </div>
+  </nav>
+
+  <section class="section">
+  <div class="col read">
+    <div class="section-head">
+      <p class="mono">ai methodology</p>
+    </div>
+    <h2>A discipline for trustworthy AI-assisted research</h2>
+    <span class="grade note grade-lead" data-grade="demonstrated">
+      <input class="note-toggle" type="checkbox" id="g-me-page">
+      <label class="grade-tag" for="g-me-page">demonstrated</label>
+      <small class="note-body">Shown to work, with its limits named. The strongest evidence is a false result it prevented.</small>
+    </span>
+    <p>AI, left alone, produces fluent, confident, and often wrong technical work. This is the record of where a frontier model failed in a hard research domain over two years, and the checks that caught it.</p>
+    <p>It is written for the people who work on this: meta-science and AI-for-science researchers, journal and standards bodies, and AI labs' evaluation teams. The paper and the reproducibility kit are free. The strongest evidence the discipline works is not a result it produced. It is a false result it prevented.</p>
+    <ul class="links">
+      <li><a href="#"><span class="k">paper</span> The methods paper, free, in full</a></li>
+      <li><a href="#"><span class="k">kit</span> The reproducibility kit, the gates and checks, free to adopt</a></li>
+      <li><a href="#"><span class="k">talk</span> Talks, workshops, advisory, if your team wants to install this practice</a></li>
+    </ul>
+    <form class="capture" action="https://buttondown.com/api/emails/embed-subscribe/REPLACE_WITH_USERNAME" method="post" data-list="professional">
+      <label for="pro-email">For the method, not the physics. Updates on the discipline and the kit.</label>
+      <div class="capture-row">
+        <input type="text" name="metadata__first_name" placeholder="First name" autocomplete="given-name">
+        <input id="pro-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required="">
+        <input type="text" name="metadata__role" placeholder="Your role">
+        <button type="submit">Subscribe</button>
+      </div>
+      <input type="hidden" name="tag" value="professional">
+    </form>
+  </div>
+</section>
+
+
+  <footer class="site-footer">
+    <div class="col">
+      <a class="brand" href="/jaysamolowicz-site/">
+        <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <line x1="1" y1="12" x2="17" y2="12"></line>
+          <line x1="6" y1="1" x2="6" y2="17"></line>
+          <circle class="mark-dot" cx="6" cy="12" r="2.4"></circle>
+        </svg>
+        Jay Samolowicz
+      </a>
+      <p>A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
+      <p class="egg"><a href="/jaysamolowicz-site/1996/" rel="nofollow">est. 1996</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+    })();
+  </script>
+
+</body>
+</html>
