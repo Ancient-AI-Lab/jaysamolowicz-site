@@ -1,0 +1,29 @@
+{
+  "sections": [
+    {
+      "id": "ts",
+      "title": "Timespace",
+      "url": "/timespace/",
+      "desc": "What if time is not only a flow, but a place you can point to. A plain-language reframe of some of the biggest open questions in physics.",
+      "grade": "hypothesis",
+      "note": "Offered as a way of seeing worth examining, not a proven theory. No new measurement is claimed."
+    },
+    {
+      "id": "me",
+      "title": "The Method",
+      "url": "/method/",
+      "desc": "Where a frontier model failed over two years of hard research, and the checks that caught it. The paper and the kit are free.",
+      "grade": "demonstrated",
+      "note": "Shown to work, with its limits named. The strongest evidence is a false result it prevented."
+    },
+    {
+      "id": "wr",
+      "title": "Writing",
+      "url": "/writing/",
+      "desc": "One idea at a time, explained plainly. New pieces land as the videos and chapters go out.",
+      "grade": "ongoing",
+      "note": "A growing set of short pieces. Each one takes a single idea and explains it the way you would to a friend who knows no physics."
+    }
+  ],
+  "standing": "The physics here is offered at hypothesis status. It is a reframe worth examining, with no new measurement claimed. The mechanism search behind it came back negative, and I say so plainly. The method is demonstrated, with its limits named. Nothing here asks you to believe the physics is right. It asks you to check the work, which is what a real claim should invite."
+}

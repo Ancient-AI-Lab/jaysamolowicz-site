@@ -8,6 +8,14 @@ module.exports = function (eleventyConfig) {
     d ? new Date(d).toISOString().slice(0, 10) : ""
   );
 
+  // Retro MM/DD/YY date, for the 1996 easter-egg page
+  eleventyConfig.addFilter("retroDate", (d) => {
+    if (!d) return "";
+    const t = new Date(d);
+    const p = (n) => String(n).padStart(2, "0");
+    return `${p(t.getMonth() + 1)}/${p(t.getDate())}/${String(t.getFullYear()).slice(2)}`;
+  });
+
   return {
     dir: { input: "src", includes: "_includes", output: "_site" },
     markdownTemplateEngine: "njk",

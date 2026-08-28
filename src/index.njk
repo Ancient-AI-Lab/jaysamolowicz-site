@@ -20,39 +20,19 @@ description: "Timespace: a plain-language reframe of physics by Jay Samolowicz. 
       <p class="mono">the work</p>
     </div>
     <ol class="idx">
+      {% for s in site.sections %}
       <li class="idx-row">
         <div class="idx-main">
-          <a class="idx-title" href="/timespace/">Timespace</a>
-          <p class="idx-desc">What if time is not only a flow, but a place you can point to. A plain-language reframe of some of the biggest open questions in physics.</p>
+          <a class="idx-title" href="{{ s.url }}">{{ s.title }}</a>
+          <p class="idx-desc">{{ s.desc }}</p>
         </div>
-        <span class="grade note" data-grade="hypothesis">
-          <input class="note-toggle" type="checkbox" id="g-ts">
-          <label class="grade-tag" for="g-ts">hypothesis</label>
-          <small class="note-body">Offered as a way of seeing worth examining, not a proven theory. No new measurement is claimed.</small>
+        <span class="grade note" data-grade="{{ s.grade }}">
+          <input class="note-toggle" type="checkbox" id="g-{{ s.id }}">
+          <label class="grade-tag" for="g-{{ s.id }}">{{ s.grade }}</label>
+          <small class="note-body">{{ s.note }}</small>
         </span>
       </li>
-      <li class="idx-row">
-        <div class="idx-main">
-          <a class="idx-title" href="/method/">The Method</a>
-          <p class="idx-desc">Where a frontier model failed over two years of hard research, and the checks that caught it. The paper and the kit are free.</p>
-        </div>
-        <span class="grade note" data-grade="demonstrated">
-          <input class="note-toggle" type="checkbox" id="g-me">
-          <label class="grade-tag" for="g-me">demonstrated</label>
-          <small class="note-body">Shown to work, with its limits named. The strongest evidence is a false result it prevented.</small>
-        </span>
-      </li>
-      <li class="idx-row">
-        <div class="idx-main">
-          <a class="idx-title" href="/writing/">Writing</a>
-          <p class="idx-desc">One idea at a time, explained plainly. New pieces land as the videos and chapters go out.</p>
-        </div>
-        <span class="grade note" data-grade="ongoing">
-          <input class="note-toggle" type="checkbox" id="g-wr">
-          <label class="grade-tag" for="g-wr">ongoing</label>
-          <small class="note-body">A growing set of short pieces. Each one takes a single idea and explains it the way you would to a friend who knows no physics.</small>
-        </span>
-      </li>
+      {% endfor %}
     </ol>
   </section>
 </main>
@@ -60,6 +40,6 @@ description: "Timespace: a plain-language reframe of physics by Jay Samolowicz. 
 <section class="standing">
   <div class="col">
     <p class="kicker mono">check the work</p>
-    <p>The physics here is offered at hypothesis status. It is a reframe worth examining, with no new measurement claimed. The mechanism search behind it came back negative, and I say so plainly. The method is demonstrated, with its limits named. Nothing here asks you to believe the physics is right. It asks you to check the work, which is what a real claim should invite.</p>
+    <p>{{ site.standing }}</p>
   </div>
 </section>
