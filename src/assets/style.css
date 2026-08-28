@@ -268,3 +268,24 @@ a:focus-visible, button:focus-visible, input:focus-visible, .note-toggle:focus-v
   .grade { order: -1; }
   .note-body { right: auto; left: 0; }
 }
+
+/* ---------------- portrait figure (about) ---------------- */
+.portrait {
+  margin: 2.4rem 0 0.5rem;
+}
+.portrait picture,
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  border: 1px solid var(--rule);
+}
+.portrait figcaption {
+  margin: 0.7rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
