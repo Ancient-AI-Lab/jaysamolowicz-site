@@ -11,13 +11,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 
   <nav class="nav">
-    <a class="brand" href="/">Jay Samolowicz <span class="pin">&#9673;</span></a>
+    <a class="brand" href="/">
+      <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <line x1="1" y1="12" x2="17" y2="12"/>
+        <line x1="6" y1="1" x2="6" y2="17"/>
+        <circle class="mark-dot" cx="6" cy="12" r="2.4"/>
+      </svg>
+      Jay Samolowicz
+    </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <div class="nav-links" id="menu">
       <a href="/timespace/"{% if page.url == '/timespace/' %} aria-current="page"{% endif %}>Timespace</a>
@@ -30,9 +37,16 @@
   {{ content | safe }}
 
   <footer class="site-footer">
-    <div class="wrap">
-      <a class="brand" href="/">Jay Samolowicz <span class="pin">&#9673;</span></a>
-      <p class="muted">A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
+    <div class="col">
+      <a class="brand" href="/">
+        <svg class="mark" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+          <line x1="1" y1="12" x2="17" y2="12"/>
+          <line x1="6" y1="1" x2="6" y2="17"/>
+          <circle class="mark-dot" cx="6" cy="12" r="2.4"/>
+        </svg>
+        Jay Samolowicz
+      </a>
+      <p>A plain-language reframe of physics, and the method behind it. The ideas, the results, and the work, open to check.</p>
     </div>
   </footer>
 
