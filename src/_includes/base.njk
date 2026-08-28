@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title }} | Jay Samolowicz</title>
+  {% if not site.live %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <meta name="description" content="{{ description or summary or 'A plain-language reframe of physics by Jay Samolowicz, and the method behind it.' }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ title }} | Jay Samolowicz">

@@ -1,4 +1,9 @@
+const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
+
 module.exports = function (eleventyConfig) {
+  // Rewrites internal href/src to respect pathPrefix (project-pages subpath).
+  eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
+
   // static passthroughs
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
@@ -18,6 +23,9 @@ module.exports = function (eleventyConfig) {
 
   return {
     dir: { input: "src", includes: "_includes", output: "_site" },
+    // Preview lives at a GitHub Pages project subpath. At launch on the custom
+    // domain (root), set this back to "/" (or pass --pathprefix=/).
+    pathPrefix: process.env.PATH_PREFIX || "/jaysamolowicz-site/",
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
   };
